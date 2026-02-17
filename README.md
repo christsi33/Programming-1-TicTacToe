@@ -37,7 +37,7 @@ An interactive, two-player Tic-Tac-Toe game developed in **C**. This project fea
 1.  Enter names and ages when prompted.
 2.  The younger player selects 'X' or 'O'.
 3.  Enter your move using space-separated numbers (e.g., `1 1` for the center on a 3x3 grid).
-    * *Note: In C, array indexing starts at 0, so 1 1 is actually the middle cell.*
+    * *Note: In C, array indexing starts at 0, so 1 1 is actually the middle cell.
 4.  If a draw occurs, type `yes` to play again on the upgraded 4x4 board!
 
 ---
