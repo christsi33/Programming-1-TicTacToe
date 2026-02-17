@@ -25,7 +25,7 @@ An interactive, two-player Tic-Tac-Toe game developed in **C**. This project fea
 
 1.  **Compile:**
     ```bash
-    gcc "tic tac toe.c" -o tictactoe
+    gcc "tictactoe.c" -o tictactoe
     ```
 2.  **Execute:**
     ```bash
