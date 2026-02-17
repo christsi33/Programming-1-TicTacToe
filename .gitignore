@@ -1,0 +1,18 @@
+# Executables (Τα αρχεία που τρέχουν το παιχνίδι)
+*.exe
+*.out
+*.app
+
+# Object files (Ενδιάμεσα αρχεία μεταγλώττισης)
+*.o
+*.obj
+
+# Φάκελοι ρυθμίσεων των IDE (VS Code, Dev-C++)
+.vscode/
+.idea/
+*.layout
+*.win
+
+# Προσωρινά αρχεία
+*.log
+*.tmp
